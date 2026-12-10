@@ -2,9 +2,9 @@
 
 <img src="assets/hero.svg" width="100%" alt="Pixel-art sunrise over purple mountains: a hooded adventurer with a backpack walks a trail with an orange fox, a purple ghost sneaks out from behind a boulder, birds fly past and prayer flags wave. Text reads: Hi, I'm Ansh. Fullstack dev and computer vision. Kathmandu, Nepal." />
 
-<a href="https://anshshrestha.com.np"><img src="https://img.shields.io/badge/PORTFOLIO-anshshrestha.com.np-ff6fb5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/ansh-shrestha-4385ba195/"><img src="https://img.shields.io/badge/LINKEDIN-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:anshshrestha15@gmail.com"><img src="https://img.shields.io/badge/EMAIL-say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://anshshrestha.com.np"  target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-anshshrestha.com.np-ff6fb5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ansh-shrestha-4385ba195/"  target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:anshshrestha15@gmail.com"  target="_blank"><img src="https://img.shields.io/badge/EMAIL-say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
